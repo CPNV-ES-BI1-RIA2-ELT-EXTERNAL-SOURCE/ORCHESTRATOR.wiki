@@ -40,18 +40,16 @@ Each step represents an action to perform within the pipeline. Steps are execute
 ### Templating
 The payload and `contactURL` support templating using available variables. These variables are defined dynamically and substituted during execution. The currently supported variables are:
 
-- `job_id`: A unique identifier (automatically incremented) for the job, accessible as `{job_id}`.
-- `hostname`: The hostname of the server, accessible as `{hostname}`.
+- `job_id`: A unique identifier (automatically incremented) for the job.
+- `hostname`: The hostname of the server.
 - `download_url`: The url given by the previous step
+
+> All these variables are accessible as `{var_name}`
 
 #### Example Payload with Templating
 ```yaml
 payload:
     dataDestination: "https://this/can/be/a/template/{job_id}"
-```
-
-#### Example contactURL with Templating
-```yaml
 contactURL: "http://{hostname}/job/{job_id}"
 ```
 
