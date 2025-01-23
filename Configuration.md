@@ -42,6 +42,7 @@ The payload and `contactURL` support templating using available variables. These
 
 - `job_id`: A unique identifier (automatically incremented) for the job, accessible as `{job_id}`.
 - `hostname`: The hostname of the server, accessible as `{hostname}`.
+- `download_url`: The url given by the previous step
 
 #### Example Payload with Templating
 ```yaml
