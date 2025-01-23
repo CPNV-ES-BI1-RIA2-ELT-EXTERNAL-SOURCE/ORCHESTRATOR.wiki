@@ -66,13 +66,13 @@ pipelines:
             contactURL: "http://{hostname}/job/{job_id}"
             method: "post"
             payload:
-                dataSource: "https://koppa.pro/dl/bi.json"
+                dataSource: "https://ExternalServer/download/{job_id}.yaml"
           - name: "Step2"
             hostname: "localhost:8001"
             contactURL: "http://{hostname}/job/{job_id}"
             method: "post"
             payload:
-                dataSource: "https://koppa.pro/dl/bi.json"
+                dataSource: "https://ExternalServer/download/{job_id}.json"
 ```
 
 ## Notes
