@@ -78,6 +78,7 @@ pipelines:
 1. The payload can be any valid string and is optional.
 2. Use `{job_id}` and `{hostname}` in the payload and `contactURL` for dynamic substitution.
 3. Ensure that the hostname and contactURL are correctly configured for the target server.
+4. WARNING: The orchestrator must receive a "dataSource" in the response to start the process
 
 This guide should help you set up and manage your pipeline configurations effectively.
 
